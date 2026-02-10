@@ -1,0 +1,46 @@
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Poppins:wght@700');
+
+/* Fontawesome */
+@import url('https://use.fontawesome.com/releases/v6.1.2/css/all.css');
+
+/* File Components stylesheets */
+@import url("components/container.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/card.css");
+
+/* Utilities */
+body {
+  margin: 0;
+  font-family: "Urbanist", sans-serif;
+  font-weight: 20;
+  font-size: 20px;
+  color: rgb(101, 93, 68);
+}
+
+h1 {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: lighter;
+  font-size: 70px;
+  margin: 0px;
+}
+
+h2 {
+  font-family: "Urbanist", sans-serif;
+  font-size: 30px;
+  font-weight: 180;
+  margin: 0px;
+}
+
+a {
+  text-decoration: none;
+  color: rgb(253, 231, 251);
+  font-size: larger;
+}
+
+.text-center {
+  text-align: center;
+  margin: 30px;
+  font-size: 50px;
+}

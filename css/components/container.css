@@ -1,0 +1,10 @@
+.container-banner {
+	max-width: 1200px;
+	margin: 0px auto;
+}
+
+.container-cards {
+  max-width: 900px;
+  margin: 0px auto;
+  padding: 50px 20px;
+}
